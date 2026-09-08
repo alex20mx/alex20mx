@@ -1,6 +1,6 @@
 # ¡Hola, soy Alexis Carrillo! 👋
 
-Soy un **Desarrollador Full-Stack** y estudiante de Ingeniería en Sistemas Computacionales. Me apasiona el desarrollo Backend, la creación de arquitecturas escalables y el despliegue de aplicaciones en la nube.
+Soy un **Desarrollador Full-Stack** y estudiante de Ingeniería en Sistemas Computacionales. Me apasiona el desarrollo Backend y Frontend, la creación de arquitecturas escalables y el despliegue de aplicaciones en la nube.
 
 ### 🚀 Sobre mí
 * 🎓 Estudiante de Ingeniería en Sistemas Computacionales en constante formación.
