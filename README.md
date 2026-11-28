@@ -89,5 +89,3 @@ Desarrollador y Project Manager de la tienda en línea: llevo el desarrollo, la 
 ## Contacto
 
 <a href="mailto:alexis.tesch2023@gmail.com"><img src="https://img.shields.io/badge/alexis.tesch2023@gmail.com-6366f1?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-
-¿Tienes un proyecto con IA, Shopify o desarrollo web? Escríbeme.
