@@ -13,6 +13,12 @@ Soy desarrollador full-stack y estudiante de Ingeniería en Sistemas Computacion
 
 Hoy desarrollo en **[Codefy](https://codefy.com.mx)**, una agencia de e-commerce y CRO, donde construí el CRM interno y su agente de IA.
 
+#### Ahora mismo
+- Desarrollando herramientas con IA en **Codefy**.
+- Llevando el desarrollo y la gestión de proyecto de la tienda Shopify de **Goga & Co**.
+- Construyendo **Agentia**, para dirigir varios agentes de IA en paralelo.
+- Aprendiendo todos los días sobre IA: nuevos modelos, agentes y formas de integrarla en productos reales.
+
 <br/>
 
 ## Automatizaciones con IA
@@ -77,3 +83,11 @@ Desarrollador y Project Manager de la tienda en línea: llevo el desarrollo, la 
 | **IA y ML** | Gemini · Deepgram · MCP · Claude Code · Codex · scikit-learn · OpenCV |
 | **Integraciones** | WhatsApp · Meta · Gmail API · Google Calendar · Extensiones de Chrome |
 | **Más** | Tauri · shadcn/ui · Zod · Vitest · Playwright · Vultr · Caddy · Railway · DigitalOcean · Postman |
+
+<br/>
+
+## Contacto
+
+<a href="mailto:alexis.tesch2023@gmail.com"><img src="https://img.shields.io/badge/alexis.tesch2023@gmail.com-6366f1?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+
+¿Tienes un proyecto con IA, Shopify o desarrollo web? Escríbeme.
