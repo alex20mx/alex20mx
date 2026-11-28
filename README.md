@@ -54,22 +54,6 @@ App de escritorio para dirigir varios agentes de IA en paralelo, cada uno con su
 
 </td>
 </tr>
-<tr>
-<td width="50%" valign="top">
-
-**[Scanify](https://github.com/alex20mx/Scanify)**<br/>
-Asesor de piel con escaneo facial en el navegador: cuestionario, recomendaciones y carrito. La imagen nunca sale del dispositivo.<br/>
-<sub>React Router · MediaPipe · Vite · Vitest</sub>
-
-</td>
-<td width="50%" valign="top">
-
-**[Quivex](https://github.com/alex20mx/Quivex)**<br/>
-Gestión de inventario y almacenes con funciones de IA, desplegada en la nube.<br/>
-<sub>Laravel · PHP · Docker</sub>
-
-</td>
-</tr>
 </table>
 
 <br/>
@@ -83,6 +67,6 @@ Gestión de inventario y almacenes con funciones de IA, desplegada en la nube.<b
 | **Datos** | <img src="https://skillicons.dev/icons?i=postgres,supabase,mysql" height="36" /> |
 | **Infra** | <img src="https://skillicons.dev/icons?i=docker,linux,vercel,git" height="36" /> |
 | **E-commerce** | Shopify · Liquid · Tiendanube |
-| **IA y ML** | Gemini · Deepgram · MCP · Claude Code · Codex · MediaPipe · scikit-learn · OpenCV |
+| **IA y ML** | Gemini · Deepgram · MCP · Claude Code · Codex · scikit-learn · OpenCV |
 | **Integraciones** | WhatsApp · Meta · Gmail API · Google Calendar · Extensiones de Chrome |
 | **Más** | Tauri · shadcn/ui · Zod · Vitest · Playwright · Vultr · Caddy · Railway · DigitalOcean · Postman |
