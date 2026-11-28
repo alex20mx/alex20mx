@@ -39,18 +39,25 @@ La IA ya no es el futuro, es el presente. Lo que marca la diferencia es integrar
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 
 **CRM Codefy** · *privado, en producción*<br/>
 Pipeline Kanban de 10 etapas, agente Cody, bandeja de WhatsApp, sincronización con Gmail, Calendar y Meet, y despliegue automático tras pasar las pruebas.<br/>
 <sub>Next.js 16 · TypeScript · Supabase · Gemini · Vultr · Caddy</sub>
 
 </td>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 
 **[Agentia](https://github.com/alex20mx/agentia)**<br/>
 App de escritorio para dirigir varios agentes de IA en paralelo, cada uno con su propia rama (*worktree*) y terminal, sin comerse la RAM.<br/>
 <sub>Tauri · Rust · SvelteKit · xterm.js</sub>
+
+</td>
+<td width="33%" valign="top">
+
+**Goga & Co** · *tienda Shopify, en producción*<br/>
+Desarrollador y Project Manager de la tienda en línea: llevo el desarrollo, la planeación y las entregas de punta a punta con el cliente.<br/>
+<sub>Shopify · Liquid · GitHub Actions</sub>
 
 </td>
 </tr>
